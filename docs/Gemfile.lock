@@ -7,9 +7,9 @@ GEM
       minitest (~> 5.1)
       tzinfo (~> 1.1)
       zeitwerk (~> 2.2)
-    addressable (2.7.0)
-      public_suffix (>= 2.0.2, < 5.0)
-    bibtex-ruby (5.1.0)
+    addressable (2.9.0)
+      public_suffix (>= 2.0.2, < 8.0)
+    bibtex-ruby (4.4.7)
       latex-decode (~> 0.0)
     citeproc (1.0.10)
       namae (~> 1.0)
@@ -290,7 +290,6 @@ GEM
     zeitwerk (2.2.2)
 
 PLATFORMS
-  ruby
 
 DEPENDENCIES
   github-pages
